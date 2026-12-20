@@ -1,0 +1,11 @@
+/models/
+/native/capture
+/fpga/build/
+/fpga/native/fpga_motion_cli
+/desktop/_pyinstaller*/
+/desktop/build/
+/desktop/dist/
+/out/
+/vendor/
+*.bit
+*.vvp

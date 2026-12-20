@@ -1,0 +1,4 @@
+# v2/desktop 桌面工作台运行与 EXE 构建依赖
+pillow>=10.0.0
+pyserial>=3.5
+pyinstaller>=6.0.0
