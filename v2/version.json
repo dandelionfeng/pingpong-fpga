@@ -1,0 +1,81 @@
+{
+  "version": "2.0.0-dev.2-ball-hand",
+  "base": "stereo-serve-v1.2.1-20261031",
+  "checkpoint": "weights/ball_hand_from_joint_640.pt",
+  "models_sha256": {
+    "pt": "d7395ef351bf5589ce57e2d08b617977157c4e898bde756434d7b91e9f058a60",
+    "onnx": "62834e538fc483e942c912477c663bf470da8e546c3be80683ecf9d089b2f201",
+    "rknn": "bf051da3806c9e48663f24b6542591f24653cff6fdaf20647dc044424255e11a"
+  },
+  "calibration_sha256": "3eb86f0c061a71c7f365d8668ab70ebac3c922a291a1ef2e511c7e679fdfdc51",
+  "target": "rk3576",
+  "motion_threshold": 12,
+  "ball_roi": {
+    "min_dynamic_range": 12,
+    "min_area": 50,
+    "max_area": 1800,
+    "min_circularity": 0.6,
+    "min_extent": 8,
+    "max_extent": 44,
+    "max_aspect": 1.8
+  },
+  "quantization": "w8a8",
+  "eye_size": [
+    1280,
+    720
+  ],
+  "detection": {
+    "ball": 0.1,
+    "hand": 0.1,
+    "nms_iou": 0.5,
+    "max_det": 100
+  },
+  "measurement": {
+    "eye_width_px": 1280,
+    "eye_height_px": 720,
+    "min_ball_confidence": 0.1,
+    "min_semantic_confidence": 0.1,
+    "max_candidates_per_eye": 8,
+    "duplicate_center_px": 2.0,
+    "epipolar_px": 3.0,
+    "reprojection_px": 5.0,
+    "min_disparity_px": 0.5,
+    "min_depth_m": 0.1,
+    "max_depth_m": 15.0,
+    "max_diameter_ratio": 2.0,
+    "prediction_gate_px": 24.0,
+    "ambiguity_distance_m": 0.01,
+    "ambiguity_cost_margin": 0.15,
+    "box_sigma_px": 2.0,
+    "gravity_m_s2": 9.80665,
+    "max_gap_s": 0.25,
+    "gate_squared": 16.27,
+    "acceleration_noise_m_s2": 4.0,
+    "initial_velocity_variance": 25.0,
+    "reacquire_streak": 3,
+    "reacquire_max_dt_s": 0.08,
+    "reacquire_max_speed_m_s": 15.0,
+    "near_px": 18.0,
+    "rise_m_s": 0.25,
+    "contact_velocity_change_m_s": 1.2,
+    "max_observation_gap_s": 0.08,
+    "min_fit_observations": 6,
+    "min_fit_span_s": 0.08,
+    "max_fit_residual_rms_m": 0.03,
+    "concave_z2_max": -0.1,
+    "post_apex_fit_points": 4,
+    "restart_holding_frames": 3,
+    "max_event_s": 4.0,
+    "max_window_frames": 256,
+    "changepoint_min_before": 4,
+    "changepoint_min_after": 6,
+    "changepoint_max_rms_m": 0.03,
+    "loo_max_pair_diff": 2
+  },
+  "field_diagnostic_relaxed": true,
+  "field_kalman_gate_squared": 1e+30,
+  "labels": [
+    "ball",
+    "hand"
+  ]
+}

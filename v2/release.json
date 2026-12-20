@@ -1,0 +1,18 @@
+{
+  "name": "发球测量系统 Optimized",
+  "version": "2.0.0-dev.2-ball-hand-Optimized",
+  "software_version": "2.0.0-dev.2-ball-hand-Optimized",
+  "runtime_profile": "ball-hand-640-rk3576-int8",
+  "backend_version": "motion7-joint-yolov8-v2",
+  "entry": "发球测量系统 Optimized.exe",
+  "configuration": "v2/version.json",
+  "frozen_configuration_sha256": "6902faded8a93acb2cfc54aa22fda8196e8db5f7e66be83103d7bd7ebb55bed4",
+  "default_camera": "/dev/video73",
+  "default_record_seconds": 30,
+  "board_root": "/userdata/pingpong-v2",
+  "result_root": "/userdata/pingpong-v2-results",
+  "board_validation": "afh03_fpga_rknn_replay_verified",
+  "physical_accuracy_validation": "pending_ground_truth",
+  "tag": "fpga-competition-2026-final-Optimized",
+  "sealed": true
+}
